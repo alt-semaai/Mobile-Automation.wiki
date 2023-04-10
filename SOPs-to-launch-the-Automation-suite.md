@@ -6,7 +6,7 @@ Open Git Bash or Terminal.
 Navigate to the directory where you want to clone the repository.
 Run the following command: git clone <repository URL>
 
-2_Install Katalon Studio:
+2)Install Katalon Studio:
 
 Download Katalon Studio from the official website: https://www.katalon.com/download/.
 Install Katalon Studio by following the installation wizard.
