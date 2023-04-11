@@ -19,7 +19,7 @@ Select the project folder and click on OK.
 
 4)Run the automated test cases:
 Open the project in Katalon Studio.
-Navigate to Test Suit.
+Navigate to Test Suite.
 Select the test suite or test case you want to run.
 Right-click on the selected test suite or test case and click on Run.
 
